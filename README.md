@@ -1,11 +1,11 @@
-# Orb Academy: Boss Rush
+# CW Learn: Boss Rush
 
 A static, no-login study game for C1 Green Electronics: a 2D auto-fire,
 dodge-and-shoot arcade shooter inspired by Mobile Legends' "Starfall
 Breakout" mini-game, where defeating bosses asks quiz questions.
 
 This is a **replacement** for this repo's earlier 3D parkour-arena version of
-Orb Academy. The previous game is preserved outside this repo (a full backup
+CW Learn. The previous game is preserved outside this repo (a full backup
 copy lives at `ITE-CW-Learn-parkour-backup` next to this project on disk, and
 in a separate `ITE-CW-BossRush` working copy used during development).
 
